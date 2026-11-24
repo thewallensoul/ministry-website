@@ -339,6 +339,33 @@ body {
   accent-color: var(--accent);
 }
 
+.support-progress-meter-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.support-progress-meter-row progress {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  margin: 0;
+}
+
+.support-progress-percent {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.support-progress .support-progress-meter-row .support-progress-percent.chatgpt {
+  border: 0;
+  border-radius: 0;
+}
+
 .support-overview {
   margin: 1.75rem 0;
 }
