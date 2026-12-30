@@ -7,7 +7,7 @@ const publicRoot = path.join(root, 'public');
 
 await mkdir(publicRoot, { recursive: true });
 
-for (const directory of ['assets', 'nav']) {
+for (const directory of ['assets', 'nav', 'newsletter']) {
   await cp(path.join(root, directory), path.join(publicRoot, directory), {
     recursive: true,
     force: true,
